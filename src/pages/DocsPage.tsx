@@ -249,12 +249,12 @@ export const DocsPage: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-spatial-bg text-spatial-text">
+    <div className="min-h-screen bg-spatial-bg text-spatial-text dark:text-white">
       {/* Editorial Hero Header */}
       <div className="relative overflow-hidden border-b border-slate-200 dark:border-spatial-border bg-gradient-to-b from-slate-100/80 via-white to-transparent dark:from-white/[0.04] dark:via-transparent dark:to-transparent pt-8 sm:pt-14 pb-10 sm:pb-16 px-4 sm:px-6">
         <div className="max-w-5xl mx-auto space-y-6 text-center">
           {/* Badge & Tagline */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 shadow-sm">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-500/10 dark:bg-emerald-700/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 shadow-sm">
             <Sparkles className="w-3.5 h-3.5" />
             <span>DOCUMENTARY & MANIFESTO • SMALL ACTS, BIG CHANGE</span>
           </div>
@@ -266,18 +266,18 @@ export const DocsPage: React.FC = () => {
           </h1>
 
           {/* Documentary Subtitle */}
-          <p className="max-w-2xl mx-auto text-sm sm:text-lg text-slate-600 dark:text-spatial-muted leading-relaxed">
+          <p className="max-w-2xl mx-auto text-sm sm:text-lg text-slate-600 dark:text-white leading-relaxed">
             An independent documentary about urban problems, forgotten voices, and the power of ordinary people to make their cities better.
           </p>
 
           {/* Quick Meta Controls */}
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2 text-xs">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-600 dark:text-spatial-muted">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-600 dark:text-white">
               <Clock className="w-3.5 h-3.5" />
               <span>7 min read</span>
             </span>
 
-            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-600 dark:text-spatial-muted">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-600 dark:text-white">
               <BookOpen className="w-3.5 h-3.5" />
               <span>10 Chapters</span>
             </span>
@@ -293,7 +293,7 @@ export const DocsPage: React.FC = () => {
 
             <button
               onClick={handleShare}
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 border border-slate-200 dark:border-white/10 text-slate-600 dark:text-spatial-muted transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 border border-slate-200 dark:border-white/10 text-slate-600 dark:text-white transition-colors cursor-pointer"
             >
               <Share2 className="w-3.5 h-3.5" />
               <span>{copied ? 'Link Copied!' : 'Share'}</span>
@@ -309,7 +309,7 @@ export const DocsPage: React.FC = () => {
           {/* Sticky Table of Contents (Desktop Sidebar) */}
           <aside className="lg:col-span-4 sticky top-24 hidden lg:block">
             <div className="rounded-2xl border border-slate-200 dark:border-spatial-border bg-white/80 dark:bg-spatial-card/90 backdrop-blur-xl p-4 shadow-sm space-y-3">
-              <div className="flex items-center gap-2 pb-2 border-b border-slate-200 dark:border-spatial-border font-bold text-xs uppercase tracking-wider text-slate-500 dark:text-spatial-muted">
+              <div className="flex items-center gap-2 pb-2 border-b border-slate-200 dark:border-spatial-border font-bold text-xs uppercase tracking-wider text-slate-500 dark:text-white">
                 <BookmarkCheck className="w-4 h-4 text-emerald-500" />
                 <span>Documentary Chapters</span>
               </div>
@@ -324,11 +324,11 @@ export const DocsPage: React.FC = () => {
                       className={`w-full text-left px-3 py-2 rounded-xl text-xs font-medium transition-all flex items-center justify-between group ${
                         isActive
                           ? 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-semibold border border-emerald-500/30'
-                          : 'text-slate-600 dark:text-spatial-muted hover:text-slate-900 dark:hover:text-spatial-text hover:bg-slate-100 dark:hover:bg-white/5'
+                          : 'text-slate-600 dark:text-white hover:text-slate-900 dark:hover:text-spatial-text hover:bg-slate-100 dark:hover:bg-white/5'
                       }`}
                     >
                       <div className="flex items-center gap-2 truncate">
-                        <span className="font-mono text-[10px] text-slate-400 dark:text-spatial-muted">
+                        <span className="font-mono text-[10px] text-slate-400 dark:text-white">
                           {idx === 0 ? 'P' : idx === DOCUMENTARY_SECTIONS.length - 1 ? 'E' : `0${idx}`}
                         </span>
                         <span className="truncate">
@@ -378,7 +378,7 @@ export const DocsPage: React.FC = () => {
 
                   <button
                     onClick={() => handleListenToSection(sec)}
-                    className="p-2 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-emerald-500/15 hover:text-emerald-500 text-slate-500 dark:text-spatial-muted transition-colors shrink-0"
+                    className="p-2 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-emerald-500/15 hover:text-emerald-500 text-slate-500 dark:text-white transition-colors shrink-0"
                     title="Read this chapter aloud"
                     aria-label={`Read ${sec.title} aloud`}
                   >

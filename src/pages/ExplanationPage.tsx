@@ -10,7 +10,7 @@ export const ExplanationPage: React.FC = () => {
   const [isPlaying, setIsPlaying] = useState(false);
 
   // Configurable video URL (e.g. YouTube civic tech demo, or direct MP4/Vimeo)
-  const videoUrl = 'https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1';
+  const videoUrl = '/videos/whatsapp-video.mp4';
 
   return (
     <div className="min-h-[calc(100vh-68px)] max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-12">
@@ -68,12 +68,12 @@ export const ExplanationPage: React.FC = () => {
             </div>
           </div>
         ) : (
-          <iframe
+          <video
             src={videoUrl}
             title="Better City Explanation Video"
-            className="w-full h-full border-0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowFullScreen
+            className="w-full h-full"
+            controls
+            autoPlay
           />
         )}
       </div>

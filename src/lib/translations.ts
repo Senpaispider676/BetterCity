@@ -2,11 +2,34 @@ import { CategoryType, UrgencyType, ReportStatusType } from '../types';
 
 export const translations = {
   en: {
+    // Docs page UI strings
+    docs: {
+      heroBadge: 'DOCUMENTARY & MANIFESTO • SMALL ACTS, BIG CHANGE',
+      heroTitle: 'The City We Live In, and the City We Deserve',
+      heroSubtitle: 'An independent documentary about urban problems, forgotten voices, and the power of ordinary people to make their cities better.',
+      metaReadTime: '7 min read',
+      metaChapters: '10 Chapters',
+      listenAloud: 'Listen Aloud (TTS)',
+      share: 'Share',
+      reportNow: 'Report an Issue Now',
+      exploreMap: 'Explore Interactive Map',
+    },
     // Brand
     brandName: 'Better City',
     brandTagline: 'Small acts, big change',
 
     // Navbar
+    docs: {
+      heroBadge: 'दस्तावेज़ & मैनिफ़ेस्टो • छोटे कार्य, बड़ा परिवर्तन',
+      heroTitle: 'शहर जहाँ हम रहते हैं, और वह शहर जो हम चाहते हैं',
+      heroSubtitle: 'एक स्वतंत्र डॉक्युमेंटरी जो शहरी समस्याओं, अनसुनी आवाज़ों, और आम लोगों की शक्ति को प्रदर्शित करती है।',
+      metaReadTime: '7 मिनट पढ़ें',
+      metaChapters: '10 अध्याय',
+      listenAloud: 'उच्च आवाज़ में सुनें (TTS)',
+      share: 'साझा करें',
+      reportNow: 'अभी समस्या दर्ज करें',
+      exploreMap: 'इंटरैक्टिव मानचित्र देखें',
+    },
     nav: {
       home: 'Home',
       map: 'Map',
@@ -325,6 +348,17 @@ export const translations = {
     brandTagline: 'Small acts, big change',
 
     // Navbar
+    docs: {
+      heroBadge: 'दस्तावेज़ & मैनिफ़ेस्टो • छोटे कार्य, बड़ा परिवर्तन',
+      heroTitle: 'शहर जहाँ हम रहते हैं, और वह शहर जो हम चाहते हैं',
+      heroSubtitle: 'एक स्वतंत्र डॉक्युमेंटरी जो शहरी समस्याओं, अनसुनी आवाज़ों, और आम लोगों की शक्ति को प्रदर्शित करती है।',
+      metaReadTime: '7 मिनट पढ़ें',
+      metaChapters: '10 अध्याय',
+      listenAloud: 'उच्च आवाज़ में सुनें (TTS)',
+      share: 'साझा करें',
+      reportNow: 'अभी समस्या दर्ज करें',
+      exploreMap: 'इंटरैक्टिव मानचित्र देखें',
+    },
     nav: {
       home: 'होम',
       map: 'नक्शा (मैप)',
