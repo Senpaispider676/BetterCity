@@ -30,52 +30,15 @@ export const ExplanationPage: React.FC = () => {
         </p>
       </div>
 
-      {/* Embedded Video Section */}
-      <div className="relative rounded-spatial-xl glass-panel overflow-hidden border border-white/15 shadow-spatial-lg aspect-video max-w-4xl mx-auto bg-black/60 group">
-        {!isPlaying ? (
-          <div className="relative w-full h-full flex items-center justify-center">
-            {/* Thumbnail Poster */}
-            <img
-              src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1600&q=80"
-              alt="Better City Platform Video"
-              className="w-full h-full object-cover opacity-60 group-hover:scale-102 transition-transform duration-500"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/20" />
-
-            {/* Play Button Overlay */}
-            <div className="relative z-10 flex flex-col items-center gap-3">
-              <motion.button
-                whileHover={{ scale: 1.1 }}
-                whileTap={{ scale: 0.95 }}
-                onClick={() => setIsPlaying(true)}
-                className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-spatial-blue text-white flex items-center justify-center shadow-spatial-lg hover:brightness-110 ring-8 ring-blue-500/20 transition-all cursor-pointer"
-                aria-label="Play Video"
-              >
-                <Play className="w-7 h-7 sm:w-8 sm:h-8 fill-current ml-1" />
-              </motion.button>
-              <span className="text-xs sm:text-sm font-semibold text-white tracking-wide drop-shadow-md">
-                {t.explanation.watchVideo}
-              </span>
-            </div>
-
-            {/* Bottom Info Bar inside Video */}
-            <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs text-white/80">
-              <span className="flex items-center gap-1.5 font-medium">
-                <Video className="w-4 h-4 text-spatial-blue" />
-                <span>Better City: Citizen Spatial Action</span>
-              </span>
-              <span className="font-mono">2:14</span>
-            </div>
-          </div>
-        ) : (
-          <video
-            src={videoUrl}
-            title="Better City Explanation Video"
-            className="w-full h-full"
-            controls
-            autoPlay
-          />
-        )}
+      {/* Instagram Reel Embed */}
+      <div className="max-w-4xl mx-auto aspect-video">
+        <blockquote
+          className="instagram-media"
+          data-instgrm-permalink="https://www.instagram.com/reel/DgSmoRbSCgj/"
+          data-instgrm-version="14"
+          style={{ background: '#FFF', border: 0, margin: 0, padding: 0, width: '100%' }}
+        ></blockquote>
+        <script async src="//www.instagram.com/embed.js"></script>
       </div>
 
       {/* 3-Step Explanation */}
